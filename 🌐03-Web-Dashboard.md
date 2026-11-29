@@ -54,7 +54,7 @@ Available endpoints:
 
 This allows Planty to be integrated into independently hosted dashboards and other applications.
 
-[Read more about the REST API.](🤝REST-API)
+[Read more about the REST API.](🤝04-REST-API)
 
 ## Dashboard Configuration
 

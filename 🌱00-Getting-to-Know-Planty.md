@@ -23,26 +23,26 @@ By combining sensors, a microcontroller and a web-based interface, Planty provid
 
 Use the following sections to learn more about Planty:
 
-### [Hardware Documentation](⚙️Hardware-Documentation)
+### [Hardware Documentation](⚙️01-Hardware-Documentation)
 
 Learn about the ESP32-C3, sensors, OLED display and wiring.
 
-### [Software Architecture](💻Software-Architecture)
+### [Software Architecture](💻02-Software-Architecture)
 
 Understand how the software works, how measurements are processed and how the different components interact.
 
-### [Web Dashboard](🌐Web-Dashboard)
+### [Web Dashboard](🌐03-Web-Dashboard)
 
 Explore the local dashboard and its functionality.
 
-### [REST API](🤝REST-API)
+### [REST API](🤝04-REST-API)
 
 Learn how to access current and historical sensor data using HTTP requests.
 
-### [Data Storage](📁Data-Storage)
+### [Data Storage](📁05-Data-Storage)
 
 Find out how Planty stores and manages historical measurements using LittleFS.
 
-### [Installation & Configuration](🔧Installation-&-Configuration)
+### [Installation & Configuration](🔧06-Installation-&-Configuration)
 
 Follow the instructions to set up your own Planty system.

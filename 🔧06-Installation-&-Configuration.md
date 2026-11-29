@@ -78,7 +78,7 @@ The REST API is available in both modes.
 
 ## 5. Configure Hardware
 
-Connect the components according to the [hardware documentation](⚙️Hardware-Documentation#pin-connections).
+Connect the components according to the [hardware documentation](⚙️01-Hardware-Documentation#pin-connections).
 
 ## 6. Upload the Web Files
 
