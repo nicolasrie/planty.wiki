@@ -7,7 +7,7 @@ This page documents the hardware components, their purpose, and their connection
 | ESP32-C3 SuperMini | Main microcontroller |
 | 0.96-inch OLED Display | Displays live sensor readings |
 | HW-038 Water Sensor | Measures soil moisture |
-| LDR (Light Dependent Resistor) | Measures ambient brightness |
+| LDR | Measures ambient brightness |
 
 ## ESP32-C3 SuperMini
 
@@ -34,7 +34,7 @@ Communication uses the I2C protocol.
 |---|---|
 | SDA | GPIO 5 |
 | SCL | GPIO 6 |
-| VCC | 3.3V (subject to module specifications) |
+| VCC | 3.3V |
 | GND | GND |
 
 ### Display Contents
@@ -58,7 +58,7 @@ The ESP32-C3 reads its analog output and converts the measurement into a percent
 | Connection | ESP32-C3 |
 |---|---|
 | Analog Output | GPIO 0 |
-| VCC | According to sensor specifications |
+| VCC | 3.3V |
 | GND | GND |
 
 The sensor is sampled five times. The average is calculated to reduce measurement fluctuations.
@@ -89,12 +89,3 @@ The measurements are converted into percentages:
 - Light level: 400–4095 → 0–100%
 
 These values are constrained to the range of 0–100%.
-
-The percentages are relative sensor readings, not calibrated physical measurements.
-
-## Important Hardware Notes
-
-- Check the voltage requirements of every sensor before connecting it.
-- Ensure that analog signals never exceed the ESP32-C3's permitted input voltage.
-- Sensor percentages should be calibrated using actual measurements.
-- GPIO availability can depend on the exact ESP32-C3 board variant.
