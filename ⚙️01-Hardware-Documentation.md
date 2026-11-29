@@ -22,6 +22,10 @@ The ESP32-C3 is the central component of Planty. It processes sensor readings, c
 - Hosting the web dashboard and REST API
 - Storing historical data using LittleFS
 
+## Wiring Diagram
+
+![Planty Wiring Diagram](https://raw.githubusercontent.com/nicolasrie/planty/cdd3bbf9f88051866290e95f0b7fd48e816e4cf8/assets/wiring_diagram.svg)
+
 ## OLED Display
 
 Planty uses a 0.96-inch SSD1306 OLED display with a resolution of 128 × 64 pixels.

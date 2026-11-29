@@ -46,3 +46,14 @@ Find out how Planty stores and manages historical measurements using LittleFS.
 ### [Installation & Configuration](🔧06-Installation-&-Configuration)
 
 Follow the instructions to set up your own Planty system.
+
+## Usage of AI
+
+This project was developed with the **assistance of AI tools**. AI was used to support **parts** of the coding, debugging, and implementation process (mostly for HTML, JavaScript and CSS).
+The generated code was reviewed, adapted, and tested as part of the development process.
+
+## Attribution
+
+[Lucide icons](https://lucide.dev)
+
+[Tea leaf icon](https://www.flaticon.com/free-icon/tea-leaves_11298473?term=tea+leaf&page=1&position=1&origin=tag&related_id=11298473)
